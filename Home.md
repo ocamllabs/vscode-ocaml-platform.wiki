@@ -4,4 +4,4 @@ This wiki is for the vscode-ocaml-platform (and associated projects) developers 
 
 ## Dev Meetings
 
-- Dev Meeting 2020.11.23
+- [Dev Meeting 2020.11.23](https://github.com/ocamllabs/vscode-ocaml-platform/wiki/Dev-Meeting-2020.11.23)
