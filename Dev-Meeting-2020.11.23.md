@@ -27,17 +27,17 @@ Attendees: @avsm @rgrinberg @voodoos @mnxn @ulugbekna @tmattio @emillon. Notes t
 ### Syntax Highlighting
 
 - Room for improvement
-  + Highlight different constructs (modules vs functions, keywords, etc.)
+  + Highlight different constructs (modules, variants, poly variants, keywords, etc.)
   + Highlight partially applied functions
   + Highlight partially format strings
 - Now that VSCode supports semantic highlighting, we don't want to invest effort in Regex anymore.
-- Blocked by merlin 3.16 - waiting for it to be released to continue work on syntax highlighting improvements
-- @ulugbekna to start exploring the semantic highlighting once merlin is ready
+- Blocked by Language Server Protocol v3.16 - waiting for it to be released to continue work on syntax highlighting improvements
+- @ulugbekna to start exploring the semantic highlighting
 
 ### ocamlformat
 
-- Problem: need to run format on every edit
-- Can we have an API in ocamlformat?
+- Problem: types on hover, or code inserted by code actions are not formatted
+- Can we have an API in ocamlformat to solve this (similar to Dune's RPC)?
 - Range formatting could solve most of our use cases, but might be heavy
 - @emillon to investigate how we could provide an API in ocamlformat, starting with formatting the `destruct` code action output
 
